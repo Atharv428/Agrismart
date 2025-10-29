@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+/* Smooth scroll and selection */
+html { scroll-behavior: smooth; }
+::selection { @apply bg-primary-300 text-gray-900; }
+
+/* App gradients and utilities */
+.ag-gradient {
+  @apply bg-gradient-to-r from-primary-600 via-sky-500 to-emerald-500;
+}
+
+.glass {
+  backdrop-filter: blur(8px);
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.08) 0%,
+    rgba(255,255,255,0.02) 100%
+  );
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+
